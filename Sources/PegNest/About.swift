@@ -8,7 +8,7 @@ final class About {
         let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0"
         let license = Bundle.main.url(forResource: "LICENSE", withExtension: "txt").flatMap { try? String(contentsOf: $0, encoding: .utf8) } ?? ""
         let policy = L("Clipboard history stays on this Mac. No accounts, analytics or developer servers. Recording is optional and can be paused. Clear history permanently deletes private copies; external screenshot originals are preserved. Privacy markers are respected, but unmarked passwords can be recorded. macOS Universal Clipboard may sync your current clipboard according to your system settings.")
-        TextPreview.shared.show("\(L("PegNest")) · \(version)\n\n\(policy)\n\n\(L("Independent modification of Tendedero by Alejandro Buján. The original author does not endorse this app."))\nhttps://github.com/alejandrobujan/tendedero\n\n\(license)")
+        TextPreview.shared.show("\(L("PegNest")) · \(version)\n\nGitHub: https://github.com/Crazy-MT/tendedero\n\(L("Developer GitHub")): https://github.com/Crazy-MT\n\n\(policy)\n\n\(L("Independent modification of Tendedero by Alejandro Buján. The original author does not endorse this app."))\nhttps://github.com/alejandrobujan/tendedero\n\n\(license)", detectLinks: true)
     }
 }
 
